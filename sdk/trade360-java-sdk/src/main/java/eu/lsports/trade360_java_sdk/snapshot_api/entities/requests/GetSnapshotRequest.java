@@ -7,9 +7,9 @@ import jakarta.annotation.Nullable;
 /**
  * Represents a request to get a snapshot of data.
  *
- * @param timestamp The timestamp of the snapshot in UTC
- * @param fromDate The start date for the snapshot in UTC
- * @param toDate The end date for the snapshot in UTC
+ * @param timestamp The timestamp of the snapshot in UTC, sent as Unix milliseconds
+ * @param fromDate The start date for the snapshot in UTC, sent as Unix milliseconds
+ * @param toDate The end date for the snapshot in UTC, sent as Unix milliseconds
  * @param sports The IDs of the sports
  * @param locations The IDs of the locations
  * @param leagues The IDs of the leagues
