@@ -1,0 +1,43 @@
+sdk/trade360-java-sdk/src/main/java/eu/lsports/trade360_java_sdk/snapshot_api/entities/requests/GetEventRequest.java
+  s_8cbef9f0536fb6::t_0e19f8c2c6ee98 10-12
+sdk/trade360-java-sdk/src/main/java/eu/lsports/trade360_java_sdk/snapshot_api/entities/requests/GetFixtureRequest.java
+  s_8cbef9f0536fb6::t_aaecd9971a1d48 10-12
+sdk/trade360-java-sdk/src/main/java/eu/lsports/trade360_java_sdk/snapshot_api/entities/requests/GetInPlayEventRequest.java
+  s_8cbef9f0536fb6::t_61b165eb5bc2ff 10-12
+sdk/trade360-java-sdk/src/main/java/eu/lsports/trade360_java_sdk/snapshot_api/entities/requests/GetLivescoreRequest.java
+  s_8cbef9f0536fb6::t_ecd18d298543c0 10-12
+sdk/trade360-java-sdk/src/main/java/eu/lsports/trade360_java_sdk/snapshot_api/entities/requests/GetMarketRequest.java
+  s_8cbef9f0536fb6::t_62e4079e53f77d 10-12
+sdk/trade360-java-sdk/src/main/java/eu/lsports/trade360_java_sdk/snapshot_api/entities/requests/GetOutrightEventRequest.java
+  s_8cbef9f0536fb6::t_2045953a0f627e 10-12
+sdk/trade360-java-sdk/src/main/java/eu/lsports/trade360_java_sdk/snapshot_api/entities/requests/GetOutrightFixtureRequest.java
+  s_8cbef9f0536fb6::t_551ed366e0f83c 10-12
+sdk/trade360-java-sdk/src/main/java/eu/lsports/trade360_java_sdk/snapshot_api/entities/requests/GetOutrightLeagueEventsRequest.java
+  s_8cbef9f0536fb6::t_e9ebb01e779bd2 10-12
+sdk/trade360-java-sdk/src/main/java/eu/lsports/trade360_java_sdk/snapshot_api/entities/requests/GetOutrightLeagueMarketRequest.java
+  s_8cbef9f0536fb6::t_2bb88d8b7ec6c6 10-12
+sdk/trade360-java-sdk/src/main/java/eu/lsports/trade360_java_sdk/snapshot_api/entities/requests/GetOutrightLeaguesRequest.java
+  s_8cbef9f0536fb6::t_218eea9121de80 10-12
+sdk/trade360-java-sdk/src/main/java/eu/lsports/trade360_java_sdk/snapshot_api/entities/requests/GetOutrightLivescoreRequest.java
+  s_8cbef9f0536fb6::t_fa9d1f3388afd7 10-12
+sdk/trade360-java-sdk/src/main/java/eu/lsports/trade360_java_sdk/snapshot_api/entities/requests/GetOutrightMarketRequest.java
+  s_8cbef9f0536fb6::t_4fc6fb7c2b929a 10-12
+sdk/trade360-java-sdk/src/main/java/eu/lsports/trade360_java_sdk/snapshot_api/entities/requests/GetSnapshotRequest.java
+  s_8cbef9f0536fb6::t_100478cb6f0b93 10-12
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.15",
+  "base_commit_sha": "d2583e9cbed8a63cf37edc929d4fef0a852ef822",
+  "prompts": {},
+  "sessions": {
+    "s_8cbef9f0536fb6": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "9e456940-d6d5-443d-be8a-fbed02a09bbe",
+        "model": "auto-smart"
+      },
+      "human_author": "shir.b <shir.b@lsports.eu>"
+    }
+  }
+}
