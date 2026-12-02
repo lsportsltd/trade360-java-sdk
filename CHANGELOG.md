@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [Release Version 2.11.20] - 2026-12-02
+
+### Added
+
+- **`Bet.settlementProbabilities`**: optional settlement outcome probabilities of Asian Handicap bets (`p_win`, `p_half_win`, `p_push`, `p_half_lose`, `p_lose`), on feed market updates and snapshot market responses. Only the outcomes that apply to the line are set, the others stay `null`.
+
+### Changed
+
+- Bumped project/module versions from `2.11.19` to `2.11.20` for a new publishable release.
+
 ## [Release Version 2.11.19] - 2026-11-17
 
 ### Fixed

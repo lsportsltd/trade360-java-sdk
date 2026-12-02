@@ -15,4 +15,11 @@ public class Bet extends BaseBet {
 
     @Nullable
     public float calculatedMargin;
+
+    /**
+     * The settlement outcome probabilities of an Asian Handicap bet.
+     * This can be {@code null} if not set.
+     */
+    @Nullable
+    public BetSettlementProbabilities settlementProbabilities;
 }
