@@ -1,0 +1,31 @@
+sdk/trade360-java-sdk/src/test/java/eu/lsports/trade360_java_sdk/common/entities/markets/BetSettlementProbabilitiesTest.java
+  s_60812b8c9da815::t_7d2b04e103bfc8 1-53
+sdk/trade360-java-sdk/src/main/java/eu/lsports/trade360_java_sdk/common/entities/markets/BetSettlementProbabilities.java
+  s_60812b8c9da815::t_73dd7750b5008e 1-36
+sdk/trade360-java-sdk/src/main/java/eu/lsports/trade360_java_sdk/common/entities/markets/Bet.java
+  s_60812b8c9da815::t_f9044083963231 18-24
+CHANGELOG.md
+  s_60812b8c9da815::t_4be7099db71f34 10-19
+pom.xml
+  s_60812b8c9da815::t_1cda002b0c43da 8
+samples/trade360-samples/pom.xml
+  s_60812b8c9da815::t_32def47479d48c 7,23
+sdk/trade360-java-sdk/pom.xml
+  s_60812b8c9da815::t_05f8aef616e5c3 7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.15",
+  "base_commit_sha": "11341847e3712c61acfa0d52427624efa04e54ff",
+  "prompts": {},
+  "sessions": {
+    "s_60812b8c9da815": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "cc5eabbf-3eca-4631-af97-152907d620eb",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "lior.a <lior.a@lsports.eu>"
+    }
+  }
+}
