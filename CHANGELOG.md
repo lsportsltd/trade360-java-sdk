@@ -16,7 +16,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 
 - Replaced `spring-boot-starter-amqp`, `-webflux` and `-validation` with explicit `spring-rabbit`, `spring-retry`, `spring-context`, `spring-webflux`, `reactor-netty-http`, `jakarta.annotation-api`, `jakarta.validation-api` and `log4j-api` dependencies. Logback, Tomcat EL, Hibernate Validator, SnakeYAML and `spring-boot*` are no longer pulled in transitively; applications that relied on them via the SDK must declare them (Spring Boot applications already have them).
-- `DynamicRabbitMQDefinitionRegistrar` no longer uses Spring Boot's `Binder`. A built-in binder reads `<prefix>.*` from the Spring `Environment` using `camelCase`, `kebab-case` or `snake_case` names, including environment variables. When no property exists under the prefix an `IllegalStateException` is thrown, as before.
+- `DynamicRabbitMQDefinitionRegistrar` no longer uses Spring Boot's `Binder`. A built-in binder reads `<prefix>.*` from the Spring `Environment` using `camelCase`, `kebab-case` or `snake_case` names, including environment variables. Property sources are visited in `Environment` precedence order, so a higher-precedence override (for example an environment variable) wins regardless of which spelling it uses. When no property exists under the prefix an `IllegalStateException` is thrown, as before.
 - Samples: Spring Boot parent 3.5.16; error handlers updated for the Spring AMQP 3.2 `RabbitListenerErrorHandler` API.
 - Bumped project/module versions from `2.11.19` to `2.11.20` for a new publishable release.
 

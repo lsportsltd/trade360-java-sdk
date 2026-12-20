@@ -89,6 +89,49 @@ class RabbitConnectionConfigurationBinderTest {
     }
 
     @Test
+    void higherPrecedenceSourceWinsEvenWithDifferentSpelling() {
+        StandardEnvironment environment = new StandardEnvironment();
+        // lowest precedence: base config using camelCase
+        environment.getPropertySources().addFirst(new MapPropertySource("base",
+                Map.of("rabbit.userName", "base-user", "rabbit.host", "base-host")));
+        // highest precedence: prod override using snake_case / kebab-case
+        environment.getPropertySources().addFirst(new MapPropertySource("prod",
+                Map.of("rabbit.user_name", "prod-user", "rabbit.host", "prod-host")));
+
+        RabbitConnectionConfiguration config =
+                RabbitConnectionConfigurationBinder.bind(environment, "rabbit").orElseThrow();
+
+        assertEquals("prod-user", config.getUserName());
+        assertEquals("prod-host", config.getHost());
+    }
+
+    @Test
+    void environmentVariableOverridesApplicationPropertiesWithDifferentSpelling() {
+        StandardEnvironment environment = new StandardEnvironment();
+        environment.getPropertySources().addFirst(new MapPropertySource("application",
+                Map.of("rabbit.userName", "file-user")));
+        environment.getPropertySources().addFirst(new SystemEnvironmentPropertySource(
+                "env", Map.of("RABBIT_USER_NAME", "env-user")));
+
+        RabbitConnectionConfiguration config =
+                RabbitConnectionConfigurationBinder.bind(environment, "rabbit").orElseThrow();
+
+        assertEquals("env-user", config.getUserName());
+    }
+
+    @Test
+    void resolvesPlaceholdersInValues() {
+        Map<String, Object> props = new HashMap<>();
+        props.put("rabbit.host", "${broker.host}");
+        props.put("broker.host", "resolved-host");
+
+        RabbitConnectionConfiguration config =
+                RabbitConnectionConfigurationBinder.bind(environmentOf(props), "rabbit").orElseThrow();
+
+        assertEquals("resolved-host", config.getHost());
+    }
+
+    @Test
     void returnsEmptyWhenNothingIsBoundUnderPrefix() {
         Optional<RabbitConnectionConfiguration> result = RabbitConnectionConfigurationBinder
                 .bind(environmentOf(Map.of("other.host", "x")), "rabbit");
