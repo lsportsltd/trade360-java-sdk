@@ -1,0 +1,23 @@
+pom.xml
+  s_57b5f2d8d913bd::t_a1cfb5a49478e5 8
+samples/trade360-samples/pom.xml
+  s_57b5f2d8d913bd::t_2598923a962c8d 7,23
+sdk/trade360-java-sdk/pom.xml
+  s_57b5f2d8d913bd::t_528337b1de2d4f 7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.15",
+  "base_commit_sha": "030dacb9ce5a68bde1d7a423e1714e3f142922c0",
+  "prompts": {},
+  "sessions": {
+    "s_57b5f2d8d913bd": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "1ffc973d-887d-46c8-a753-abe3c50d2b48",
+        "model": "glm-5p3-flash-high"
+      },
+      "human_author": "liorelisberg <liorelisberg@gmail.com>"
+    }
+  }
+}

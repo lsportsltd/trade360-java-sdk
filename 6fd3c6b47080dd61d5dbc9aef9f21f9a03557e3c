@@ -1,0 +1,21 @@
+sdk/trade360-java-sdk/src/main/java/eu/lsports/trade360_java_sdk/common/entities/markets/Bet.java
+  s_7865c5f46f2604::t_593ba35540387c 10-12,20-35,38-39
+sdk/trade360-java-sdk/src/test/java/eu/lsports/trade360_java_sdk/common/entities/markets/BetTest.java
+  s_7865c5f46f2604::t_13caf048332764 3-5,10-13,23-57
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.15",
+  "base_commit_sha": "6fd3c6b47080dd61d5dbc9aef9f21f9a03557e3c",
+  "prompts": {},
+  "sessions": {
+    "s_7865c5f46f2604": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "387ed150-bc41-4598-bf55-37919bc00da0",
+        "model": "glm-5p3-flash-high"
+      },
+      "human_author": "liorelisberg <liorelisberg@gmail.com>"
+    }
+  }
+}
