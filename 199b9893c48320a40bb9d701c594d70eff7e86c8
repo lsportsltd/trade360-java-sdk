@@ -1,0 +1,23 @@
+sdk/trade360-java-sdk/src/test/java/eu/lsports/trade360_java_sdk/feed/rabbitmq/configurations/RabbitConnectionConfigurationBinderTest.java
+  s_27999dcabfd38d::t_62b89cfad144cc 91-133
+sdk/trade360-java-sdk/src/main/java/eu/lsports/trade360_java_sdk/feed/rabbitmq/configurations/RabbitConnectionConfigurationBinder.java
+  s_27999dcabfd38d::t_c441a05e6fc787 9,11,19-25,62-82
+CHANGELOG.md
+  s_27999dcabfd38d::t_38b8994e5e661f 19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.15",
+  "base_commit_sha": "199b9893c48320a40bb9d701c594d70eff7e86c8",
+  "prompts": {},
+  "sessions": {
+    "s_27999dcabfd38d": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "ff069bed-0b0d-48b4-ab72-bbd7b12f07f9",
+        "model": "auto-smart"
+      },
+      "human_author": "shir.b <shir.b@lsports.eu>"
+    }
+  }
+}
