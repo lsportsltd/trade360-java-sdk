@@ -10,7 +10,6 @@ import org.springframework.beans.BeansException;
 import org.springframework.beans.factory.support.BeanDefinitionRegistry;
 import org.springframework.beans.factory.support.BeanDefinitionRegistryPostProcessor;
 import org.springframework.beans.factory.support.GenericBeanDefinition;
-import org.springframework.boot.context.properties.bind.Binder;
 import org.springframework.core.env.Environment;
 import org.springframework.retry.interceptor.RetryOperationsInterceptor;
 
@@ -31,8 +30,7 @@ public class DynamicRabbitMQDefinitionRegistrar implements BeanDefinitionRegistr
      */
     public DynamicRabbitMQDefinitionRegistrar(Environment environment, String rabbitPrefix, MessageRecoverer messageRecoverer) {
         this.messageRecoverer = messageRecoverer;
-        rabbitConnectionConfiguration = Binder.get(environment)
-                .bind(rabbitPrefix, RabbitConnectionConfiguration.class)
+        rabbitConnectionConfiguration = RabbitConnectionConfigurationBinder.bind(environment, rabbitPrefix)
                 .orElseThrow(IllegalStateException::new);
         RabbitMqConnectionConfigurationValidator.validate(rabbitConnectionConfiguration);
     }
