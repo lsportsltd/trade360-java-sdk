@@ -1,0 +1,39 @@
+sdk/trade360-java-sdk/src/main/java/eu/lsports/trade360_java_sdk/feed/rabbitmq/configurations/DynamicRabbitMQDefinitionRegistrar.java
+  s_27999dcabfd38d::t_47afe58145b379 33
+sdk/trade360-java-sdk/pom.xml
+  s_27999dcabfd38d::t_c7c5d758d40e68 56,59-60,63,65,68-69,72-73,76,78,81,83,86-87,90,96,106,108,120-121,162-172
+  s_27999dcabfd38d::t_b77a914f1f993e 99,112-116,119,122
+  s_27999dcabfd38d::t_917ed7b285dd0e 7,32-50,52-55,57-58,61-62,64,66-67,70-71,74-75,77,79-80,82,84-85,88,92-93,97,101-105,107,109-111,117-118,123-124
+sdk/trade360-java-sdk/src/main/java/eu/lsports/trade360_java_sdk/feed/rabbitmq/configurations/RabbitConnectionConfigurationBinder.java
+  s_27999dcabfd38d::t_650df75eb9c353 1-63
+sdk/trade360-java-sdk/src/test/java/eu/lsports/trade360_java_sdk/feed/rabbitmq/configurations/RabbitConnectionConfigurationBinderTest.java
+  s_27999dcabfd38d::t_985c3d6e8087ef 1-104
+CHANGELOG.md
+  s_27999dcabfd38d::t_d1baa6584f81e4 10-22
+README.md
+  s_27999dcabfd38d::t_9056436a8a5eb9 23,361-364,369-377,384-386
+pom.xml
+  s_27999dcabfd38d::t_7422e78667b6c5 8
+samples/trade360-samples/pom.xml
+  s_27999dcabfd38d::t_5dafe6584fd338 7,16,23,33-36
+samples/trade360-samples/src/main/java/eu/lsports/trade360feedexample/handlers/inplay/errors/InplayErrorMessageHandler.java
+  s_27999dcabfd38d::t_1f2626cf6d8d5a 25
+samples/trade360-samples/src/main/java/eu/lsports/trade360feedexample/handlers/prematch/errors/PrematchErrorMessageHandler.java
+  s_27999dcabfd38d::t_b7e13c52b1e914 26
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.15",
+  "base_commit_sha": "2dd59bc1b45c9dd9c0801cde93ba113069e3eaba",
+  "prompts": {},
+  "sessions": {
+    "s_27999dcabfd38d": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "ff069bed-0b0d-48b4-ab72-bbd7b12f07f9",
+        "model": "auto-smart"
+      },
+      "human_author": "shir.b <shir.b@lsports.eu>"
+    }
+  }
+}
