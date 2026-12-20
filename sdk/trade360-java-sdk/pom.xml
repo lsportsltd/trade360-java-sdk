@@ -96,6 +96,16 @@
             <groupId>org.springframework.retry</groupId>
             <artifactId>spring-retry</artifactId>
         </dependency>
+        <!--
+            Spring Boot core jar (NOT a starter, NOT the parent), used only by DynamicRabbitMQDefinitionRegistrar
+            for property binding. Optional: it is not forced on integrators. Applications that use the registrar
+            are Spring Boot applications and already have it; they keep whatever Boot 3.x version they manage.
+        -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot</artifactId>
+            <optional>true</optional>
+        </dependency>
         <!-- Spring Framework (WebClient, bean registration, Environment) -->
         <dependency>
             <groupId>org.springframework</groupId>

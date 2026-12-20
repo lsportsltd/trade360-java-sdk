@@ -20,7 +20,7 @@ The SDK serves as the primary integration point for Java-based applications cons
 
 **Technologies & Frameworks:**
 - **Java 17** (JDK 17 required)
-- **Spring Framework 6.2 / Spring AMQP 3.2** (no Spring Boot dependency; versions aligned with the Spring Boot 3.5 BOM)
+- **Spring Framework 6.2 / Spring AMQP 3.2** (no Spring Boot parent or starters; versions aligned with the Spring Boot 3.5 BOM)
 - **Spring AMQP** (RabbitMQ integration)
 - **Spring WebFlux** (Reactive HTTP client using `WebClient`)
 - **Project Reactor** (Reactive streams for asynchronous operations)
@@ -358,7 +358,7 @@ sequenceDiagram
 
 ## 🧩 Dependencies
 
-The SDK does **not** inherit from or depend on Spring Boot. Its dependency versions come from the Spring Boot 3.5
+The SDK does **not** inherit from Spring Boot or pull Boot starters. Only the small `spring-boot` jar is used (optional, for property binding in `DynamicRabbitMQDefinitionRegistrar`), so add it if your application is not a Spring Boot app. Its dependency versions come from the Spring Boot 3.5
 BOM (imported in `dependencyManagement`, plus security overrides for Jackson, Netty, Log4j and the RabbitMQ client).
 Your application's own dependency management (for example a newer Spring Boot) always takes precedence.
 
@@ -369,6 +369,7 @@ Your application's own dependency management (for example a newer Spring Boot) a
 | `spring-rabbit` | 3.2.x | RabbitMQ integration |
 | `spring-retry` | 2.0.x | Listener retry interceptor |
 | `spring-context` | 6.2.x | Bean registration, `Environment` |
+| `spring-boot` (optional) | 3.5.x | `Binder` for `rabbitmq.*` properties; provided by your Boot application |
 | `spring-webflux` + `reactor-netty-http` | 6.2.x / 1.2.x | Reactive HTTP client (WebClient) |
 | `jakarta.validation-api` | 3.0.x | Validation annotations (bring your own provider, e.g. Hibernate Validator) |
 | `jackson-databind` | 2.21.x | JSON serialization/deserialization |
