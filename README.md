@@ -20,7 +20,7 @@ The SDK serves as the primary integration point for Java-based applications cons
 
 **Technologies & Frameworks:**
 - **Java 17** (JDK 17 required)
-- **Spring Boot 3.3.2** (Spring Framework ecosystem)
+- **Spring Framework 6.2 / Spring AMQP 3.2** (no Spring Boot parent or starters; versions aligned with the Spring Boot 3.5 BOM)
 - **Spring AMQP** (RabbitMQ integration)
 - **Spring WebFlux** (Reactive HTTP client using `WebClient`)
 - **Project Reactor** (Reactive streams for asynchronous operations)
@@ -358,24 +358,33 @@ sequenceDiagram
 
 ## 🧩 Dependencies
 
+The SDK does **not** inherit from Spring Boot or pull Boot starters. Only the small `spring-boot` jar is used (optional, for property binding in `DynamicRabbitMQDefinitionRegistrar`), so add it if your application is not a Spring Boot app. Its dependency versions come from the Spring Boot 3.5
+BOM (imported in `dependencyManagement`, plus security overrides for Jackson, Netty, Log4j and the RabbitMQ client).
+Your application's own dependency management (for example a newer Spring Boot) always takes precedence.
+
 ### Core Dependencies
 
 | Dependency | Version | Purpose |
 |------------|---------|---------|
-| `spring-boot-starter-amqp` | 3.3.2 | RabbitMQ integration |
-| `spring-boot-starter-webflux` | 3.3.2 | Reactive HTTP client (WebClient) |
-| `spring-boot-starter-validation` | 3.3.2 | Bean validation |
-| `jackson-databind` | 2.15.x | JSON serialization/deserialization |
-| `jackson-datatype-jsr310` | 2.15.x | Java 8 time support in Jackson |
-| `lombok` | 1.18.x | Boilerplate code reduction |
+| `spring-rabbit` | 3.2.x | RabbitMQ integration |
+| `spring-retry` | 2.0.x | Listener retry interceptor |
+| `spring-context` | 6.2.x | Bean registration, `Environment` |
+| `spring-boot` (optional) | 3.5.x | `Binder` for `rabbitmq.*` properties; provided by your Boot application |
+| `spring-webflux` + `reactor-netty-http` | 6.2.x / 1.2.x | Reactive HTTP client (WebClient) |
+| `jakarta.validation-api` | 3.0.x | Validation annotations (bring your own provider, e.g. Hibernate Validator) |
+| `jackson-databind` | 2.21.x | JSON serialization/deserialization |
+| `jackson-datatype-jsr310` | 2.21.x | Java 8 time support in Jackson |
+| `log4j-api` | 2.25.x | Logging API (no binding; Spring Boot apps already bridge it to SLF4J) |
+| `lombok` | 1.18.x (optional) | Boilerplate code reduction |
 | `jetbrains-annotations` | 17.0.0 | Nullability annotations |
 
 ### Test Dependencies
 
 | Dependency | Version | Purpose |
 |------------|---------|---------|
-| `spring-boot-starter-test` | 3.3.2 | Testing utilities |
-| `spring-rabbit-test` | 3.1.x | RabbitMQ testing |
+| `spring-boot-starter-test` | 3.5.x | Testing utilities (test scope only) |
+| `hibernate-validator` | 8.0.x | Bean Validation provider for tests |
+| `spring-rabbit-test` | 3.2.x | RabbitMQ testing |
 | `junit` | 4.13.2 | Unit testing framework |
 | `okhttp3` | 5.0.0-alpha.14 | HTTP client for testing |
 | `mockwebserver` | 5.0.0-alpha.14 | Mock HTTP server |
