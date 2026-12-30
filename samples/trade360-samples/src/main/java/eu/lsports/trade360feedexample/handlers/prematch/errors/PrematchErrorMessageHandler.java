@@ -9,14 +9,8 @@ import java.text.MessageFormat;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
-@SuppressWarnings("removal")
 public class PrematchErrorMessageHandler implements RabbitListenerErrorHandler {
     protected static final Logger logger = LogManager.getLogger();
-
-    @Override
-    public Object handleError(Message amqpMessage, org.springframework.messaging.Message<?> message, ListenerExecutionFailedException exception) throws Exception {
-        return null;
-    }
 
     @Override
     public Object handleError(Message amqpMessage, Channel channel, org.springframework.messaging.Message<?> message, ListenerExecutionFailedException exception) throws Exception {
@@ -29,6 +23,6 @@ public class PrematchErrorMessageHandler implements RabbitListenerErrorHandler {
         logger.error("{0}: message: {1} ", connectionName, message.getPayload());
         // Further message handling can be added here, e.g. send to DLQ
 
-        return RabbitListenerErrorHandler.super.handleError(amqpMessage, channel, message, exception);
+        return null;
     }
 }
