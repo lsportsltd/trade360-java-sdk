@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [Release Version 2.11.21] - 2026-12-30
+
+### Added
+
+- **`Bet.pushProbability`** (`PushProbability`), **`Bet.halfWinProbability`** (`HalfWinProbability`) and **`Bet.halfLossProbability`** (`HalfLossProbability`): optional settlement probabilities on Asian Handicap bets, on feed market updates and snapshot market responses. A field with no value is not sent and reads as `null`; a value of 0 reads as `0.0`. When a newer update for the same bet leaves a field out, the earlier value no longer applies, so replace the whole stored bet or clear the missing fields.
+
+### Changed
+
+- Bumped project/module versions from `2.11.20` to `2.11.21` for a new publishable release.
+
 ## [Release Version 2.11.20] - 2026-12-20
 
 ### Security
