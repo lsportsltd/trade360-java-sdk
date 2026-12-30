@@ -1,0 +1,21 @@
+CHANGELOG.md
+  s_109800ba51730b::t_2706a4e860caa7 14-18
+sdk/trade360-java-sdk/src/main/java/eu/lsports/trade360_java_sdk/common/entities/markets/Bet.java
+  s_109800ba51730b::t_ec6b24a03e55f6 10-12,21-24,31-34,40-44
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.15",
+  "base_commit_sha": "295553554b1dd0eb92a479e0e9fe2edf41ab9a32",
+  "prompts": {},
+  "sessions": {
+    "s_109800ba51730b": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "44932269-a37b-4835-9641-59bbbcf15b49",
+        "model": "default"
+      },
+      "human_author": "unknown"
+    }
+  }
+}
